@@ -1,0 +1,10 @@
+Table,Purpose,Key Fields,Database
+profiles,User profile information (extends Supabase auth.users),"id (UUID), full_name, avatar_url, role",PostgreSQL (Supabase)
+series,Documentary series metadata and information,"id, slug, title, synopsis, poster_url, tags[]",PostgreSQL (Supabase)
+episodes,Individual episodes within series,"id, series_id, episode_number, title, video_url, duration",PostgreSQL (Supabase)
+episode_transcripts,Timestamped transcript data for episodes,"id, episode_id, timestamp, text_content",PostgreSQL (Supabase)
+community_posts,User-generated forum posts and discussions,"id, user_id, title, content, created_at",PostgreSQL (Supabase)
+post_comments,Nested comments on community posts,"id, post_id, user_id, content, parent_comment_id",PostgreSQL (Supabase)
+user_viewing_history,Track user viewing progress and history,"id, user_id, episode_id, progress_seconds, completed",PostgreSQL (Supabase)
+chat_conversations,Chat conversation sessions (Firestore),"conversation_id, user_id, created_at, title",Firestore
+chat_messages,Individual chat messages (Firestore),"message_id, conversation_id, content, role, timestamp",Firestore

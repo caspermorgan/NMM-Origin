@@ -1,0 +1,10 @@
+Service,Free Tier Limits,Cost After Limits,Suitability for NMM
+Vercel (Frontend & Serverless),"100 GB bandwidth, 1000 serverless executions, 3 team members","$20/month Pro plan, $0.12/GB bandwidth",Excellent - covers initial MVP needs
+Supabase (Database & Auth),"500 MB database, 50K active users, 5 GB egress, 2 GB file storage","$25/month Pro plan, $0.125/GB database",Good - sufficient for hobby project start
+GitHub (Version Control),"Unlimited public repos, 2000 minutes CI/CD","$4/user/month for private repos, $0.08/minute CI/CD",Perfect - unlimited for open source
+AWS S3 (Storage),"5 GB storage, 20K GET requests, 2K PUT requests","$0.023/GB storage, $0.0004/1K requests",Limited - may need upgrade for video storage
+Gemini API (AI Chat),"15 requests/minute, 1500 requests/day (free tier)","$7 per 1M tokens (input), $21 per 1M tokens (output)",Good for testing - will need upgrade for production
+Next.js (Framework),Open source - no limits,Free,Perfect - industry standard
+Tailwind CSS (Styling),Open source - no limits,Free,Perfect - optimal for modern UI
+Framer Motion (Animations),Open source - no limits,Free,Perfect - essential for kinetic minimalism
+React Three Fiber (3D),Open source - no limits,Free,Perfect - enables 3D glass tiles
